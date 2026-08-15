@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working in Highperformr.AI<br>👯 I’m looking to collaborate on stuff.
+Building Something
 
 
 # 💻 Tech Stack:
