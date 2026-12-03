@@ -34,7 +34,7 @@ right now i'm building [**scalio**](https://scalio.app). before that i was cto a
 
 [something](https://shinjan.dev) (cto, exited) · amboras (founding eng, yc p26) · [highperformr.ai](https://www.highperformr.ai) · indus · museLIVE · ionio · swift money
 
-<sub>7 teams in 3 years · 15k+ users on one app · −40% api latency · 3 hackathon wins in 3 months</sub>
+<sub>7 teams in 3 years · 150k+ users on one app · −40% api latency · 3 hackathon wins in 3 months</sub>
 
 &nbsp;
 
