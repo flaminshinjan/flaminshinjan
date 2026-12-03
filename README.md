@@ -1,18 +1,43 @@
-# 💫 About Me:
-Building Something
+<a href="https://shinjan.dev"><img src="assets/banner.jpg" alt="Shinjan Patra, AI and infra builder" width="100%"></a>
 
+### hey, i'm shinjan 👋
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![UNREAL](https://img.shields.io/badge/unreal-%2320232a.svg?style=for-the-badge&logo=unreal-engine&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Threejs](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![GIT](https://img.shields.io/badge/Git-fc6d26?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) 	![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Threejs](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=flaminshinjan&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=flaminshinjan&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=flaminshinjan&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+i build ai-native products from zero to production: the agent loops, backend, infra, interfaces, and all the ugly things in between.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+right now i'm building [**scalio**](https://scalio.app). before that i was cto at something (exited), so 2x founder. based in bangalore.
 
-### 😂 Random Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
+&nbsp;
 
----
+**currently**
+
+- 🛠️ shipping [scalio.app](https://scalio.app): a team of ai agents that runs marketing for small businesses: posts, reels, websites, ads and customer replies, all from one chat
+- 🎙️ deep in voice agents: livekit, pipecat, cartesia, latency over everything
+- 🧠 small models that plan. much agent. very plan.
+
+**stuff i've built**
+
+| | |
+|---|---|
+| [**infrawise**](https://github.com/flaminshinjan/infrawise) | lease a live android emulator in your browser, then drive it by typing what you want. [demo ↗](https://shared-device-lab-web.fly.dev/) |
+| [**buildr**](https://github.com/flaminshinjan/buildr) | a marketplace where ai agents find, negotiate with and pay other agents in usdc. zero humans in the loop. [demo ↗](https://buildr-ashen.vercel.app) |
+| [**conversacore**](https://github.com/flaminshinjan/conversacore) | pipecat-compatible voice gateway built for 5,000+ concurrent calls |
+| [**healthcare-voice**](https://github.com/flaminshinjan/healthcare-voice) | empathy-tuned voice care advisor (pipecat + tavus + cartesia + claude) |
+| [**aether-defi**](https://github.com/flaminshinjan/aether-defi) | a cinematic three.js world that goes from moonlit midnight to sunrise |
+
+**stack**
+
+`typescript` `python` `go` `dart` · `next.js` `react native` `flutter` · `fastapi` `postgres` `redis` · `mastra` `pipecat` `livekit` · `aws` `vercel` `fly`
+
+<sub>flutter → go → typescript → agents. still shipping.</sub>
+
+**been around**
+
+[something](https://shinjan.dev) (cto, exited) · amboras (founding eng, yc p26) · [highperformr.ai](https://www.highperformr.ai) · indus · museLIVE · ionio · swift money
+
+<sub>7 teams in 3 years · 15k+ users on one app · −40% api latency · 3 hackathon wins in 3 months</sub>
+
+&nbsp;
+
+**say hi** → [shinjan.dev](https://shinjan.dev) · [x](https://x.com/shinjanpatra) · [linkedin](https://www.linkedin.com/in/shinjan-p-82b2bb21b/)
+
+<sub>come build something weird with me. ☐ sleep ☑ ship</sub>
