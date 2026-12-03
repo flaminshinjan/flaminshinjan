@@ -1,4 +1,4 @@
-<a href="https://shinjan.dev"><img src="assets/banner.jpg" alt="Shinjan Patra, AI and infra builder" width="100%"></a>
+<a href="https://shinjan.dev"><img src="assets/banner.svg" alt="shinjan patra, ai and infra builder" width="100%"></a>
 
 ### hey, i'm shinjan 👋
 
